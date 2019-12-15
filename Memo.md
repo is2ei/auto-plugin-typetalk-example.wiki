@@ -1,1 +1,1 @@
-Welcome to the auto-plugin-typetalk-example wiki!
+- [npm-package.json | npm Documentation](https://docs.npmjs.com/files/package.json)
